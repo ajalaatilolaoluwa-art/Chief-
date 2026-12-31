@@ -1,0 +1,19 @@
+#mnav{display:none}body.media nav>:not(.brand):not(#mnav){display:none}body.media #mnav{display:block}
+body.media h1#title{font:500 clamp(2.2rem,6vw,3.4rem)/1.15 "Bodoni Moda",serif}
+#en{max-width:1100px}
+#en .card{margin:0 0 16px;padding:20px;min-width:0;max-width:none}
+#en h2{font:500 1.25rem "Bodoni Moda",serif;margin:0 0 8px}
+#en h3{font-size:1rem;margin:6px 0}
+#en label{display:block;padding:4px 0}
+#en input:not([type=checkbox]){font:inherit;font-size:16px;padding:6px 8px;border:1px solid #0003;border-radius:10px;background:#fff8;color:#2a1418;max-width:100%}
+#en>.pill,#en>.bar2>.pill:not(.main),#hmenu{background:var(--blush);color:#2a1418}
+#en>.pill.main{background:var(--mid);color:#fff}
+#en>p{margin-bottom:8px}
+#en .card{background:#fbf3ea;color:#2e171b}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:12px}
+.tile{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;min-width:0;overflow-wrap:anywhere}.tile small{display:block;opacity:.7}
+.art{display:grid;place-content:center;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:12px;padding:6px;text-align:center;margin-bottom:6px;background:linear-gradient(135deg,#b8707a,#6e2534);color:#fbf3ea;box-shadow:0 6px 14px #0003;overflow:hidden}.art.sq{aspect-ratio:1}img.art{padding:0}
+.detail-card .art{max-width:180px}
+.eps{display:flex;flex-wrap:wrap;gap:6px}.eps button{min-width:40px;min-height:40px;font:inherit;color:inherit;border:1px solid var(--mid);border-radius:10px;background:none;cursor:pointer}.eps button[aria-pressed=true]{background:var(--mid);color:#fff}
+#en select{font:inherit;font-size:16px;padding:6px 8px;border-radius:10px;border:1px solid #0003;background:#fbf3ea;color:#2e171b}
+#mmenu{display:none}@media(max-width:720px){#mmenu{display:inline-block;margin-bottom:12px}}
